@@ -12,10 +12,11 @@ export async function GET() {
   const URL = process.env.NEXT_PUBLIC_URL as string;
   return Response.json({
     accountAssociation: {
-      // these will be added in step 5
-      header: "",
-      payload: "",
-      signature: "",
+      header:
+        "eyJmaWQiOjEwMjM1MjQsInR5cGUiOiJjdXN0b2R5Iiwia2V5IjoiMHhkNzIwYjM2MDREYjYxMTg4RDJEMGExRDczZmJhZjFDQzMxMjJkNmE5In0",
+      payload: "eyJkb21haW4iOiJ1bmktdG91ci1wb2oxLnZlcmNlbC5hcHAifQ",
+      signature:
+        "dQAlV3W/VoQM4KSUrclcbBabafTuz8fmD5Ie01O8TvMH03U1X0OI9A3io6+2EKqBzm3AuwVDu/g8D31fw2K6Dxw=",
     },
     miniapp: {
       version: "1",
